@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1076547788963",
+    "project_id": "capstonemonitoring-65133",
+    "storage_bucket": "capstonemonitoring-65133.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1076547788963:android:953f1f91b4882091b79f16",
+        "android_client_info": {
+          "package_name": "caps.track1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNKCdj4HPyTjqeRYamErOSl-ID_k562TQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
